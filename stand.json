@@ -1,13 +1,13 @@
 {
  "version": "W-1.4",
- "erzeugt": "2026-12-16T04:47:17Z",
+ "erzeugt": "2026-12-16T19:57:35Z",
  "modus": "taeglich",
  "stationen": {
   "DWD-06263": {
    "name": "Singen",
    "erster_tag": "2004-07-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 8202,
+   "letzter_tag": "2026-12-15",
+   "tage": 8203,
    "werte_akt": 547,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
@@ -15,8 +15,8 @@
   "DWD-02712": {
    "name": "Konstanz",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
    "werte_akt": 549,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
@@ -24,9 +24,9 @@
   "MCH-GUT": {
    "name": "Güttingen",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
+   "letzter_tag": "2026-12-15",
    "tage": 13164,
-   "werte_akt": 348,
+   "werte_akt": 349,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   }
@@ -35,60 +35,60 @@
   "BR-W": {
    "name": "Bodanrück West/Zentral",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   },
   "BR-O": {
    "name": "Bodanrück Ost",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   },
   "BR-F": {
    "name": "Bodanrück Feucht-/Tieflage",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   },
   "HG-B": {
    "name": "Hegaualb Engen-Bargen",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   },
   "HG-S": {
    "name": "Hegau Braunerde Vulkantuff",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   },
   "HG-K": {
    "name": "Hegau Pararendzina Deckentuff",
    "erster_tag": "1990-12-01",
-   "letzter_tag": "2026-12-14",
-   "tage": 13163,
-   "werte_akt": 27,
-   "werte_temp": 27,
+   "letzter_tag": "2026-12-15",
+   "tage": 13164,
+   "werte_akt": 28,
+   "werte_temp": 28,
    "perzentile_echt": 72,
    "perzentile_zu_kurz": 0
   }
@@ -153,16 +153,16 @@
    "DWD-06263": {
     "spalten": 22,
     "erster_tag": "2004-07-01",
-    "letzter_tag": "2026-12-14",
-    "letzter_tag_boden": "2026-12-14",
-    "letzter_tag_schnee": "2026-12-14"
+    "letzter_tag": "2026-12-15",
+    "letzter_tag_boden": "2026-12-15",
+    "letzter_tag_schnee": "2026-12-15"
    },
    "DWD-02712": {
     "spalten": 22,
     "erster_tag": "1959-07-01",
-    "letzter_tag": "2026-12-14",
-    "letzter_tag_boden": "2026-12-14",
-    "letzter_tag_schnee": "2026-12-14"
+    "letzter_tag": "2026-12-15",
+    "letzter_tag_boden": "2026-12-15",
+    "letzter_tag_schnee": "2026-12-15"
    },
    "MCH-GUT": {
     "spalten": 39,
@@ -194,7 +194,7 @@
   },
   "vorhersage": {
    "BR-W": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -203,7 +203,7 @@
     ]
    },
    "BR-O": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -212,7 +212,7 @@
     ]
    },
    "BR-F": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -221,7 +221,7 @@
     ]
    },
    "HG-B": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -230,7 +230,7 @@
     ]
    },
    "HG-S": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -239,7 +239,7 @@
     ]
    },
    "HG-K": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -248,7 +248,7 @@
     ]
    },
    "DWD-06263": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
@@ -257,7 +257,7 @@
     ]
    },
    "DWD-02712": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-26",
     "modelle": [
@@ -267,7 +267,7 @@
     ]
    },
    "MCH-GUT": {
-    "ausgabe": "2026-12-16T04:47Z",
+    "ausgabe": "2026-12-16T19:58Z",
     "erster_tag": "2026-12-16",
     "letzter_tag": "2026-12-22",
     "modelle": [
